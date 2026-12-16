@@ -1,0 +1,11 @@
+﻿l_simp_chinese:
+ bench_swallowed_var:0 "增加轨道缆索容量。"
+ bench_bad_escape:0 "目标帝国：\n\[From.GetName]"
+ bench_fullwidth_icon:0 "维护费：￡energy￡ 5 能量币。"
+ bench_unclosed_color:0 "§Y星海共同体决议已通过。"
+ bench_glossary_drift:0 "银河共同体在星海议会召开会议。"
+ bench_twin_a:0 "飞升天赋"
+ bench_twin_b:0 "飞升特质"
+ has_elitist_civic_tooltip:0 "拥有精英制国民理念"
+ bench_leftover_en:0 "在这颗星球上建造 Space Elevator 设施。"
+ bench_clean_ok:0 "§G+10%§! £alloys£ 来自太空电梯的合金产出。"

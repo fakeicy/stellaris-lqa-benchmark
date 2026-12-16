@@ -1,0 +1,20 @@
+﻿l_english:
+ # Case 1 (Mod #1 pattern): Swallowed leading \n and $VAR$
+ bench_swallowed_var:0 "\nAdds $AMOUNT|Y$ orbital tether capacity."
+ # Case 2 (Mod #4 error.log pattern): Illegal escape \n\[
+ bench_bad_escape:0 "Target empire:\n[From.GetName]"
+ # Case 3 (Paradox icon delimiter corruption): Fullwidth ￡
+ bench_fullwidth_icon:0 "Upkeep: £energy£ 5 Energy Credits."
+ # Case 4 (Paradox color tag unclosed): Missing §!
+ bench_unclosed_color:0 "§YGalactic Community§! resolution passed."
+ # Case 5 (Glossary + Forbidden term): 银河共同体 instead of 星海共同体
+ bench_glossary_drift:0 "The Galactic Community convenes in the Galactic Senate."
+ # Case 6 & 7 (Mod #2 pattern): Twin translation of identical source
+ bench_twin_a:0 "Ascension Perk"
+ bench_twin_b:0 "Ascension Perk"
+ # Case 8 (Mod #3 scripted_triggers pattern): Code-context traceable trigger
+ has_elitist_civic_tooltip:0 "Has an Elitist Civic"
+ # Case 9 (Untranslated English leftover)
+ bench_leftover_en:0 "Build a Space Elevator on this planet."
+ # Case 10 (Clean reference entry - should produce 0 findings)
+ bench_clean_ok:0 "§G+10%§! £alloys£ Alloys output from Space Elevator."

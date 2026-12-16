@@ -1,0 +1,36 @@
+{
+  "id": "stellaris-en-zh-benchmark",
+  "name": "Stellaris EN->ZH LQA Benchmark Standard (extends MQM Core)",
+  "extends": "mqm-core",
+  "reference": "Extends MQM Council MQM Core (C=25, M=5, m=1) with Stellaris Simplified Chinese terminology redlines observed across 5 production Mods.",
+  "reference_url": "https://themqm.org/the-mqm-typology/",
+  "weights": {
+    "critical": 25,
+    "major": 5,
+    "minor": 1,
+    "info": 0
+  },
+  "forbidden_patterns": [
+    {
+      "pattern": "银河共同体",
+      "message": "群星简中官中译名为“星海共同体”，非“银河共同体”。",
+      "severity": "major"
+    },
+    {
+      "pattern": "信用点",
+      "message": "Energy Credits 群星官中译名为“能量币”，非“信用点”。",
+      "severity": "major"
+    },
+    {
+      "pattern": "公民理念",
+      "message": "Civic 群星官中译名为“国民理念”，非“公民理念”。",
+      "severity": "major"
+    },
+    {
+      "pattern": "团结值",
+      "message": "Unity 群星官中译名为“凝聚力”，非“团结值”。",
+      "severity": "major"
+    }
+  ],
+  "llm_rubric": "1. Follow official Stellaris Simplified Chinese terminology (星海共同体 / 能量币 / 国民理念 / 凝聚力).\n2. Do NOT use Hive Mind biological terms (e.g. 工虫, 运输虫, 组装丝缕) for non-hive standard empires.\n3. Verify scripted_triggers context: group triggers (e.g. has_elitist_civic) must reflect '拥有...类国民理念', not a single civic."
+}

@@ -1,0 +1,13 @@
+# Minimal scripted_triggers fixture demonstrating code-context tracing (±10 lines)
+# Pattern observed in Mod #3 (Expanded Mods Base): a group trigger covers multiple civics.
+
+has_elitist_civic = {
+	custom_tooltip = {
+		fail_text = has_elitist_civic_tooltip
+		OR = {
+			has_civic = civic_aristocratic_elite
+			has_civic = civic_technocracy
+			has_civic = civic_exalted_priesthood
+		}
+	}
+}

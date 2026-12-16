@@ -1,0 +1,90 @@
+{
+  "benchmark_version": "1.0.0",
+  "language_pair": "en -> zh-CN (Stellaris Simplified Chinese)",
+  "totals": {
+    "mods_shipped": 5,
+    "total_lines": 4447,
+    "total_english_words": 62851,
+    "total_api_cost_cny": 3.15,
+    "mods_1_to_4_api_requests": 580,
+    "mods_1_to_4_tokens": 851184,
+    "in_game_loc_errors_after_lqa": 0
+  },
+  "superstates_100_entry_ablation": {
+    "sample_size": 100,
+    "raw_llm_translation": {
+      "markup_integrity_rate": 0.51,
+      "glossary_violations": 43
+    },
+    "lqa_guarded_pipeline": {
+      "markup_integrity_rate": 1.0,
+      "glossary_violations": 0
+    }
+  },
+  "mods": [
+    {
+      "index": 0,
+      "name": "Superstates (4.6 Update)",
+      "source_workshop_id": "3852995114",
+      "cn_workshop_id": "3856584589",
+      "lines": 997,
+      "english_words": 17591,
+      "api_cost_cny": 0.11,
+      "key_lqa_findings": [
+        "100-entry high-risk ablation: markup integrity improved from 51% to 100%, glossary violations reduced from 43 to 0",
+        "In-game error.log verified 0 localisation errors"
+      ]
+    },
+    {
+      "index": 1,
+      "name": "Space Elevators",
+      "source_workshop_id": "2754434184",
+      "lines": 175,
+      "english_words": 631,
+      "translation_seconds": 2.2,
+      "key_lqa_findings": [
+        "Caught 3 swallowed leading \\n / $VAR$ tokens",
+        "Semantic review caught 4 hive-mind terminology bleeds (transports->运输虫, assembly lines->组装丝缕)"
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Overpowered Civics Mod Updated",
+      "source_workshop_id": "3116804238",
+      "lines": 200,
+      "english_words": 1967,
+      "translation_seconds": 6.8,
+      "key_lqa_findings": [
+        "Pre-translation alignment on 11 core domain terms",
+        "Deterministic LQA caught 4 twin translations; semantic pass fixed 24 entries"
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Expanded Mods Base",
+      "source_workshop_id": "2994821528",
+      "lines": 1021,
+      "english_words": 9188,
+      "translation_seconds": 20.4,
+      "key_lqa_findings": [
+        "Validated replace/ directory override mapping",
+        "Code-context tracing into scripted_triggers fixed 6 group trigger tooltips",
+        "Semantic review fixed 80 entries"
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Expanded Espionage and Diplomacy",
+      "source_workshop_id": "2574175110",
+      "lines": 2054,
+      "english_words": 33474,
+      "translation_seconds": 42.3,
+      "key_lqa_findings": [
+        "Inherited 32 shared keys + 8 terminology groups from Mod #3",
+        "Dual-dimension batching + JSONL checkpoint cache finished in 42.3s",
+        "Semantic review fixed 215 entries (including workers->工虫)",
+        "In-game error.log caught and fixed illegal \\n\\[ escape sequence (promoted into LocGuard BAD_ESCAPE rule)"
+      ]
+    }
+  ]
+}
